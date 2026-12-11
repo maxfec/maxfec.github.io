@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maxime Fecteau | writer · educator · researcher</title>
 	<link rel="icon" type="image/png" href="/favicon.png">
+    <meta name="description" content="Maxime Fecteau, essayist and SSHRC postdoctoral researcher at the Université de Montréal. Climate testimony, ecocriticism, environmental humanities. / Essayiste et chercheur postdoctoral : témoignage climatique, écocritique, humanités environnementales.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://maximefecteau.com/">
+    <meta property="og:title" content="Maxime Fecteau | writer · educator · researcher">
+    <meta property="og:description" content="Maxime Fecteau, essayist and SSHRC postdoctoral researcher at the Université de Montréal. Climate testimony, ecocriticism, environmental humanities. / Essayiste et chercheur postdoctoral : témoignage climatique, écocritique, humanités environnementales.">
+    <meta property="og:image" content="https://maximefecteau.com/headshot.jpg">
+    <meta name="twitter:card" content="summary">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
@@ -583,6 +590,9 @@
    <script>
         function setLanguage(lang) {
             document.documentElement.lang = lang;
+            document.title = lang === 'fr'
+                ? 'Maxime Fecteau | écrivain · enseignant · chercheur'
+                : 'Maxime Fecteau | writer · educator · researcher';
             localStorage.setItem('preferredLanguage', lang);
 
             document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -594,7 +604,8 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            const savedLang = localStorage.getItem('preferredLanguage') || 'en';
+            const browserLang = (navigator.language || '').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+            const savedLang = localStorage.getItem('preferredLanguage') || browserLang;
             setLanguage(savedLang);
 
  	// Auto-update copyright year
@@ -695,10 +706,10 @@
                     </h2>
                     <p>
                         <span class="lang-en">
-                            I am an essayist and PhD candidate in Literary Studies at Université du Québec à Montréal (UQAM). My current research examines how women scientists since Rachel Carson have developed a hybrid writing style that merges scientific precision with literary sensitivity to document ecological transformations.
+                            I am an essayist and SSHRC postdoctoral researcher at the Université de Montréal, Centre for Planetary Literary and Cultural Studies (CELCP). My research develops climate testimony, a form of personal narrative that links lived experience to planetary change, and puts it into practice through community writing workshops.
                         </span>
                         <span class="lang-fr">
-                            Je suis essayiste et candidat au doctorat en études littéraires à l’Université du Québec à Montréal (UQAM). Mes recherches actuelles examinent comment les femmes scientifiques, depuis Rachel Carson, ont développé un style d’écriture hybride alliant précision scientifique et sensibilité littéraire pour documenter les transformations écologiques.
+                            Je suis essayiste et chercheur postdoctoral (CRSH) à l’Université de Montréal, au Centre de recherche des études littéraires et culturelles sur la planétarité (CELCP). Mes recherches développent le témoignage climatique, une forme de récit personnel qui relie l’expérience vécue aux mutations planétaires, et le mettent en pratique dans des ateliers d’écriture communautaires.
                         </span>
                     </p>
                     <p>
@@ -743,12 +754,14 @@
 
                 <p>
                     <span class="lang-en">
-                        My doctoral research positions me to teach environmental literature and ecocriticism.
+                        My research positions me to teach environmental literature and ecocriticism.
                         I am preparing a course that approaches environmental nonfiction as witness writing, exploring how scientific attention can be transmuted into literary inquiry, and how emotions can serve as lenses for registering ecological erosion.
+                        My postdoctoral workshops on climate testimony extend this teaching beyond the university, into schools and community settings.
                     </span>
                     <span class="lang-fr">
-                        Mes recherches doctorales me préparent à enseigner la littérature environnementale et l’écocritique.
+                        Mes recherches me préparent à enseigner la littérature environnementale et l’écocritique.
                         Je conçois un cours qui abordera l’essai environnemental comme forme testimoniale, explorant comment l’attention scientifique peut se muer en une enquête littéraire, et comment les émotions peuvent servir de lentille pour prendre acte de l’érosion des mondes vivants.
+                        Mes ateliers postdoctoraux sur le témoignage climatique prolongent cet enseignement hors de l’université, en milieux scolaires et communautaires.
                     </span>
                 </p>
 
@@ -761,8 +774,6 @@
                     </span>
                 </p>
             </section>
-
-                </section>
 
 
                 <section id="research" class="section-block">
@@ -780,23 +791,48 @@
 <p></p><p></p>
                     <div class="research-highlight">
                         <p class="research-highlight-title">
-                            <span class="lang-en"><em>After Carson: The Literary Efforts of Women of Science</em></span>
-                            <span class="lang-fr"><em>Soigner, composer, témoigner : crises et écritures du vivant dans les essais de femmes de science</em></span>
+                            <span class="lang-en"><em>Climate Testimony: Toward a Practice of Self-Narrative for the Planetary Age</em></span>
+                            <span class="lang-fr"><em>Le témoignage climatique : vers une pratique du récit de soi pour l’ère planétaire</em></span>
+                        </p>
+                        <p class="research-subtitle">
+                            <span class="lang-en">Postdoctoral project · Université de Montréal (CELCP) &amp; University of Cambridge · 2027–2029</span>
+                            <span class="lang-fr">Projet postdoctoral · Université de Montréal (CELCP) et Université de Cambridge · 2027–2029</span>
                         </p>
                         <p>
                             <span class="lang-en">
-                                This doctoral project investigates how writers such as Lynn Margulis, Jane Goodall, and Sylvia Earle transformed their marginalized positions in science into methodological strengths, developing approaches where empathy and personal experience enhance inquiry.
+                                In cities, climate change arrives as slow, diffuse shifts—heat islands, stressed trees, unsettled seasons—that rarely become stories. This project theorizes climate testimony, a hybrid of testimony and self-narrative that ties intimate experience to planetary change, and maps its narrative strategies across a French- and English-language corpus. It then turns these findings into co-creation workshops in Montreal, helping urban publics perceive the changes underway and speak from lived experience in environmental debate.
                             </span>
                             <span class="lang-fr">
-                                Ce projet de doctorat examine comment des écrivaines comme Lynn Margulis, Jane Goodall et Sylvia Earle ont transformé leur marginalisation scientifique en atout méthodologique, développant des approches où l’empathie et l’expérience personnelle enrichissent l’enquête.
+                                En ville, la crise climatique se manifeste par des mutations lentes et diffuses – îlots de chaleur, arbres stressés, saisons déréglées – qui peinent à faire récit. Ce projet théorise le témoignage climatique, forme hybride entre témoignage et récit de soi qui relie l’expérience intime aux métamorphoses planétaires, et en cartographie les stratégies narratives dans un corpus francophone et anglophone. Il traduit ensuite ces acquis en ateliers de cocréation à Montréal, pour aider les publics urbains à percevoir les mutations en cours et à prendre la parole, depuis l’expérience vécue, dans le débat environnemental.
                             </span>
-                        <!-- </p>
-                        <p> -->
+                        </p>
+                    </div>
+
+                    <p class="keywords">
+                        <span class="lang-en">climate testimony · self-narrative · planetarity · research-creation · environmental humanities · urban ecology</span>
+                        <span class="lang-fr">témoignage climatique · récit de soi · planétarité · recherche-création · humanités environnementales · écologie urbaine</span>
+                    </p>
+
+                    <div class="section-header-label" style="margin-top: 1.5rem;">
+                        <span class="lang-en">Doctoral Project</span>
+                        <span class="lang-fr">Projet doctoral</span>
+                    </div>
+
+                    <div class="research-highlight">
+                        <p class="research-highlight-title">
+                            <span class="lang-en"><em>After Carson: The Literary Efforts of Women of Science</em></span>
+                            <span class="lang-fr"><em>Soigner, composer, témoigner : crises et écritures du vivant dans les essais de femmes de science</em></span>
+                        </p>
+                        <p class="research-subtitle">
+                            <span class="lang-en">Université du Québec à Montréal · 2026</span>
+                            <span class="lang-fr">Université du Québec à Montréal · 2026</span>
+                        </p>
+                        <p>
                             <span class="lang-en">
-                                The project maps alternative ecological knowledge systems in which vulnerability functions as a perceptual tool and writing itself becomes a method for exploring connections between individual and planetary bodies.
+                                This doctoral project investigated how writers such as Lynn Margulis, Jane Goodall, and Sylvia Earle transformed their marginalized positions in science into methodological strengths, developing approaches where empathy and personal experience enhance inquiry. It mapped alternative ecological knowledge systems in which vulnerability functions as a perceptual tool and writing itself becomes a method for exploring connections between individual and planetary bodies.
                             </span>
                             <span class="lang-fr">
-                                Le projet cartographie des savoirs écologiques alternatifs où la vulnérabilité agit comme outil perceptuel et où l’écriture devient une méthode pour explorer les liens entre corps individuels et planétaires.
+                                Ce projet de doctorat a examiné comment des écrivaines comme Lynn Margulis, Jane Goodall et Sylvia Earle ont transformé leur marginalisation scientifique en atout méthodologique, développant des approches où l’empathie et l’expérience personnelle enrichissent l’enquête. Il a cartographié des savoirs écologiques alternatifs où la vulnérabilité agit comme outil perceptuel et où l’écriture devient une méthode pour explorer les liens entre corps individuels et planétaires.
                             </span>
                         </p>
                     </div>
@@ -889,7 +925,13 @@
                          <li class="pub-item">
                             <span class="pub-title">Douleurs rebelles</span> 
                             <span class="lang-en">(edited with J. Bélanger & M. Delvaux)</span><span class="lang-fr">(numéro dirigé avec J. Bélanger et M. Delvaux)</span><br>
-                            <span class="pub-venue"><i>Saturne</i>, 2026.</span>
+                            <div class="pub-meta-row">
+                                <span class="pub-venue"><i>Saturne</i>, 2026.</span>
+                                <div class="pub-links">
+                                    <a href="https://revuesaturne.com/numeros/douleurs-rebelles/" class="pill-link" target="_blank">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>WEB</a>
+                                </div>
+                            </div>
                         </li>
                     </ul>
 
@@ -906,7 +948,6 @@
 						<li class="pub-item">
                             <span class="pub-title">Savoirs situés, mondes partagés : la cosmopolitique des scientifiques‑écrivaines</span>
                             <span class="pub-venue"><span class="lang-en">Forthcoming</span><span class="lang-fr">À paraître</span> 2027.</span>
-                        </li>
                         </li>
                         <li class="pub-item">
                             <span class="pub-title">Le secret du vent</span>
@@ -933,7 +974,7 @@
                     <ul class="pub-list">
                         <li class="pub-item">
                             <span class="pub-title">Penser l’éco-anxiété en milieu scolaire : regards et pratiques enseignantes</span>
-                            <span class="lang-en">(with E. Saint-Pierre Mousset et A. Agundez Rodriguez)</span><span class="lang-fr">(avec E. Saint-Pierre Mousset et A. Agundez Rodriguez)</span><br>
+                            <span class="lang-en">(with E. Saint-Pierre Mousset and A. Agundez Rodriguez)</span><span class="lang-fr">(avec E. Saint-Pierre Mousset et A. Agundez Rodriguez)</span><br>
                             <span class="pub-venue"><span class="lang-en">Forthcoming</span><span class="lang-fr">À paraître</span> 2027.</span>
                         </li>
 						<li class="pub-item">
@@ -971,6 +1012,7 @@
                                 <i class="fa-regular fa-file-pdf"></i> PDF
                             </a>
                         </div>
+                        </div>
                         </li>
                         <li class="pub-item">
                             <span class="pub-title">Ma vieille, tu m’as jeté sur une nouvelle planète</span>
@@ -1003,6 +1045,7 @@
                             <a href="https://ecozona.eu/article/view/5559/6339" class="pill-link" target="_blank">
                                 <i class="fa-regular fa-file-pdf"></i> PDF
                             </a>
+                        </div>
                         </div>
                         </li>
                         <li class="pub-item">
@@ -1072,10 +1115,6 @@
                         <span class="lang-fr">Communications récentes</span>
                     </div>
                     <ul class="pub-list">
-                        <li class="pub-item">
-                            <span class="pub-title">Le témoignage écologique : gestes et écritures documentaires chez Rachel Carson et Elizabeth Kolbert</span>
-                            <span class="pub-venue"><span class="lang-en">Forthcoming</span><span class="lang-fr">À venir</span> 2026.</span>
-                        </li>
 						<li class="pub-item">
                             <span class="pub-title">“What Mystery Pervades a Well!”: Lynn Margulis in Conversation with Emily Dickinson</span>
                             <span class="pub-venue"><i>Margaret Fuller and 19C American Women Writers Observing Nature, Engaging Science</i>, MLA Convention, January 10, 2026.</span>
@@ -1137,8 +1176,8 @@
                         <div class="service-journal-pills">
                         <span class="journal-pill">Éducation relative à l’environnement</span>
                         </div>
-                  </div>
                 </section>
+            </div>
 
             <!-- Right column (sidebar) -->
             <aside>
@@ -1148,13 +1187,22 @@
                         <span class="lang-fr">Formation</span>
                     </h3>
                     <ul class="award-list">
+                        <li>
+                            <span class="award-name">
+                                    <span class="lang-en">Postdoctoral Fellowship in Comparative Literature</span>
+                                    <span class="lang-fr">Stage postdoctoral en littérature comparée</span>
+<br>
+                                <span class="lang-en" style="font-size:0.96em; color:var(--muted);">Université de Montréal (2027–2029)</span>
+                                <span class="lang-fr" style="font-size:0.96em; color:var(--muted);">Université de Montréal (2027–2029)</span>
+                            </span>
+                        </li>
                          <li>
                             <span class="award-name">
                                    <span class="lang-en">PhD Literary Studies</span>
                                     <span class="lang-fr">Doctorat en études littéraires</span>
 <br>
-                                <span class="lang-en" style="font-size:0.96em; color:var(--muted);">UQAM (2026)</span>
-                                <span class="lang-fr" style="font-size:0.96em; color:var(--muted);">UQAM (2026)</span>
+                                <span class="lang-en" style="font-size:0.96em; color:var(--muted);">Université du Québec à Montréal (2026)</span>
+                                <span class="lang-fr" style="font-size:0.96em; color:var(--muted);">Université du Québec à Montréal (2026)</span>
                             </span>
                         </li>
                         <li>
@@ -1162,8 +1210,8 @@
                                     <span class="lang-en">Visiting Scholar</span>
                                     <span class="lang-fr">Chercheur invité</span>
 <br>
-                                <span class="lang-en" style="font-size:0.96em; color:var(--muted);">UPenn (2025)</span>
-                                <span class="lang-fr" style="font-size:0.96em; color:var(--muted);">UPenn (2025)</span>
+                                <span class="lang-en" style="font-size:0.96em; color:var(--muted);">University of Pennsylvania (2025)</span>
+                                <span class="lang-fr" style="font-size:0.96em; color:var(--muted);">Université de Pennsylvanie (2025)</span>
                             </span>
                         </li>
                          <li>
@@ -1171,8 +1219,8 @@
                                     <span class="lang-en">MA Literary Studies</span>
                                     <span class="lang-fr">Maîtrise en études littéraires</span>
 <br>
-                                <span class="lang-en" style="font-size:0.96em; color:var(--muted);">UQAM (2022)</span>
-                                <span class="lang-fr" style="font-size:0.96em; color:var(--muted);">UQAM (2022)</span>
+                                <span class="lang-en" style="font-size:0.96em; color:var(--muted);">Université du Québec à Montréal (2022)</span>
+                                <span class="lang-fr" style="font-size:0.96em; color:var(--muted);">Université du Québec à Montréal (2022)</span>
                             </span>
                         </li>
  <li>
